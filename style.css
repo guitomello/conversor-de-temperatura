@@ -1,0 +1,87 @@
+* {
+    font-family: "Lexend", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(10, 6, 29);
+    color: white;
+}
+
+header {
+    text-align: center;
+    color: rgb(255, 102, 0);
+    font-size: 20px;
+    margin: 20px 10px;
+}
+
+main {
+    font-size: 22px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(158, 158, 158, 0.301);
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid rgb(255, 102, 0);
+    border-radius: 10px;
+    
+}
+
+.fa {
+    margin-right: 8px;
+    color: rgb(255, 136, 0);
+}
+
+.fa-temperature-half {
+    color: rgb(255, 136, 0);
+}
+
+input {
+    color: white;
+    padding: 5px;
+    font-size: 16px;
+    text-align: center;
+    border: transparent;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.349);
+}
+
+.unidade-temperatura {
+    margin-top: 10px;
+}
+
+select {
+    color: white;
+    padding: 5px;
+    font-size: 16px;
+    text-align: center;
+    border: transparent;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.349);
+}
+
+option {
+    color: black;
+}
+
+.resultado {
+    margin-top: 16px;
+}
+
+button {
+    color: white;
+    background-color: rgb(255, 136, 0);
+    font-size: 20px;
+    margin: 20px 0;
+    padding: 10px;
+    border: transparent;
+    border-radius: 12px;
+}
+
+button:disabled {
+    background-color: rgba(255, 136, 0, 0.199);
+}
+

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="src/img/thermometer.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inconsolata:wght@200..900&family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <title>Conversor de Temperaturas</title>
+</head>
+<body>
+    <header>
+        <h1 class="header-title"><i class="fa fa-fire"></i>Bem-vindo(a) ao Conversor de Temperaturas!</h1>
+    </header>
+
+    <main>
+        <div class="input-container">
+            <label for="temperatura"><i class="fa fa-fire"></i>Insira a temperatura:</label>
+            <input id="temperatura" type="number">
+        </div>
+
+        <div class="unidade-temperatura">
+            <label for="selecao-unidade"><i class="fa fa-temperature-half"></i>Selecione a unidade:</label>
+            <select id="selecao-unidade">
+                <option value="celcius">°C</option>
+                <option value="fahrenheit">°F</option>
+                <option value="kelvin">°K</option>
+            </select>
+        </div>
+
+        <div class="resultado">          
+            <p id="tUm"></p>
+            <p id="tDois"></p>
+        </div>
+
+        <div class="botoes">
+            <button class="botao-converter" id="converter" onclick="converterTemperatura()">Converter</button>
+            <button class="botao-reiniciar" id="reiniciar" onclick="reiniciarConversao()" disabled>Reiniciar</button>
+        </div>
+    </main>
+
+</body>
+<script src="app.js" defer></script>
+<script src="https://kit.fontawesome.com/ab24be02e8.js" crossorigin="anonymous"></script>
+</html>
